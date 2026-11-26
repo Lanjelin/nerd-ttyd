@@ -4,7 +4,7 @@ ttyd is a simple command-line tool for sharing terminal over the web.
 This repo offers an automatic build on latest version that includes `JetBrains NerdFont`, and the Chinese font `Sarasa Mono SC`.  
 
 ## [ttyd-ng](https://github.com/lanjelin/ttyd-ng)
-As the latest release of the upstream [ttyd](https://github.com/tsl0922/ttyd) is [over 2 years old](https://github.com/tsl0922/ttyd/releases/tag/1.7.7), and its list of issues/PR only grows, I've made a fork where I've added the most important fixes, updated dependencies, and added new features like custom font loading (locally or from CDN), as well as a PWA mode with a proper softkeys overlay.
+As the latest release of the upstream [ttyd](https://github.com/tsl0922/ttyd) is [over 2 years old](https://github.com/tsl0922/ttyd/releases/tag/1.7.7), and its list of issues/PR only grows, I've made a fork where I've added the most important fixes, updated dependencies, and added new features like [custom font loading](https://github.com/lanjelin/ttyd-ng#custom-terminal-font) (locally or from CDN), as well as a [PWA mode](https://github.com/lanjelin/ttyd-ng#mobile-installed-app) with a proper softkeys overlay.
 
 ## Installation
 
